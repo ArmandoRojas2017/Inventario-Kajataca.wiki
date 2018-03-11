@@ -4,6 +4,8 @@ Un sistema de inventario realizado para la asignatura de implantación de sistem
 
 Se llama [Kajataca](http://kajataca300.blogspot.com/2018/02/blog-post_12.html) en honor a un gran chaman de la tribu [Sioux](https://es.wikipedia.org/wiki/Sioux) 
 
+![](https://2.bp.blogspot.com/-kyCnAB94-68/WqV5lpucBrI/AAAAAAAAABc/FPwV3LLAU_0hsdU0H4ibhnQO16euhd1CACLcBGAs/w945-h600-p-k-no-nu/kajataca.jpg)
+
 Este sistema tiene 3 finalidades principales las cuales son:
 
 1. Aprobar la asignatura de implantación de sistemas para estar un paso más cerca de lograr el sueño, ser [Ingeniero de Sistemas](https://es.wikipedia.org/wiki/Ingenier%C3%ADa_de_sistemas), a pesar de la situación en mi querida [Venezuela](https://es.wikipedia.org/wiki/Venezuela)
